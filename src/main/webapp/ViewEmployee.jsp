@@ -1,0 +1,29 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>View Employee</title>
+</head>
+<body bgcolor="cyan">
+
+	<h1 align="center">Welcome To View Page</h1>
+
+<form action="<%= request.getContextPath() %>/viewemp" method="get">
+
+    <table align="center" border="5" cellpadding="10" cellspacing="10"
+           bgcolor="lightblue" width="500">
+
+        <tr>
+            <td align="center">View All Employee</td>
+            <td align="center">
+                <input type="submit" value="View All Employee"
+                       style="width:150px; height:40px; background-color:yellow;">
+            </td>
+        </tr>
+
+    </table>
+</form>
+</body>
+</html>
