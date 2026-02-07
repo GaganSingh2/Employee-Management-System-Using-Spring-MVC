@@ -7,7 +7,7 @@ It allows an Admin to manage employee records by performing CRUD (Create, Read, 
 
 This project was built as a hands-on learning project to gain practical experience with Spring MVC architecture, layered application design, form handling, and database integration using Spring JDBC (JdbcTemplate).
 
-🚀 Functionalities
+🚀 Functionalities------
 
 The Admin can perform the following operations:
 
